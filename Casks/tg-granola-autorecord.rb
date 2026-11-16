@@ -1,6 +1,6 @@
 cask "tg-granola-autorecord" do
-  version "1.0.0"
-  sha256 "d5fe7957e1d57d08c47f1617e78a0bd865c07fae038c43bba58f54306e8e6da5"
+  version "1.0.1"
+  sha256 "4207f250d9d9db36cf99c4d3014a91506e2847e5506273d89d30a53a5adca144"
 
   url "https://github.com/leplik/tg-granola-autorecord/releases/download/v#{version}/tg-granola-autorecord-#{version}.zip"
   name "Telegram-Granola Autorecord"
